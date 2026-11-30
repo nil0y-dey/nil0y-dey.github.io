@@ -57,6 +57,12 @@
   }
 
 
+  /* ---------------- publication numbers: [n] newest-first, published only ---------------- */
+  (function () {
+    var t = document.querySelectorAll('#publications .pubs:not(.prep) .pub-title');
+    t.forEach(function (el, i) { el.setAttribute('data-n', t.length - i); });
+  })();
+
   /* ---------------- interactive name ---------------- */
   (function () {
     var h = document.querySelector('.hero h1');
