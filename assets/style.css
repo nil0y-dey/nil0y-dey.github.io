@@ -92,12 +92,6 @@ h1 { font-family: var(--serif); font-size: clamp(2.3rem, 5vw, 3.25rem); line-hei
 .btn.primary { background: var(--accent); color: var(--color-accent-ink); border-color: var(--accent); }
 .btn.primary:hover { background: var(--color-focus); border-color: var(--color-focus); }
 .btn.primary:active { background: var(--color-accent-2); border-color: var(--color-accent-2); color: var(--color-accent-ink); }
-/* venom button (assets/venom.js): when WebGL runs, the goo slab is drawn under the link, which stays the real,
-   clickable, focusable button with its own crisp text; without WebGL it is the plain primary button above */
-.venom-stage { position: absolute; pointer-events: none; }
-.venom-on .links { position: relative; z-index: 1; }
-.venom-on .btn.venom { min-height: 52px; padding: 0 var(--space-lg); background: transparent; border-color: transparent; color: var(--color-venom-ink); }
-.venom-on .btn.venom:hover, .venom-on .btn.venom:active { background: transparent; border-color: transparent; color: var(--color-venom-ink); }
 .btn.big { padding: var(--space-sm) var(--space-lg); font-size: 1rem; }
 .profiles { display: flex; flex-wrap: wrap; column-gap: var(--space-lg); margin-top: var(--space-xs); }
 .plink { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; color: var(--ink-2); font-size: .9rem; font-weight: 500; text-decoration: none; transition: color var(--dur-micro) var(--ease-out); }

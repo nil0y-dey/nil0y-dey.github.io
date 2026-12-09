@@ -22,8 +22,6 @@
   --ink: var(--color-ink); --ink-2: var(--color-ink-2); --ink-3: var(--color-muted); --line: var(--color-rule);
   --accent: var(--color-accent); --accent-2: var(--color-focus); --cite: var(--color-accent);
   --accent-soft: color-mix(in oklab, var(--color-accent) 12%, transparent); --band: var(--color-paper-3);
-  /* the venom button: goo in the theme's azure, its label in the accent's ink */
-  --color-venom: var(--color-accent); --color-venom-ink: var(--color-accent-ink);
   --shadow: var(--shadow-card); --serif: var(--font-display); --sans: var(--font-body); --mono: var(--font-outlier); --radius: 0px;
 }
 /* light: derived for the owner's theme toggle, never inverted; the same azure, deepened to read on paper */
