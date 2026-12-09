@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100,400;100,500;125,300&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=10">
+  <link rel="stylesheet" href="assets/style.css?v=14">
   <script>
     document.documentElement.classList.add('js');
     try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
@@ -169,20 +169,37 @@
       </li>
     </ol>
 
+    <h3 class="label">Submitted for publication</h3>
+    <ol class="pubs prep">
+      <li class="pub">
+        <div class="pub-venue">
+          <span class="venue ghost">S1</span>
+          <span class="mono year">2026</span>
+        </div>
+        <div class="pub-body">
+          <span class="pub-title plain">Verify or Default: Optimal emissions verification in multi-tier supply chains under the EU Carbon Border Adjustment Mechanism</span>
+          <p class="authors"><strong>N. Dey</strong></p>
+        </div>
+      </li>
+      <li class="pub">
+        <div class="pub-venue">
+          <span class="venue ghost">S2</span>
+          <span class="mono year">2026</span>
+        </div>
+        <div class="pub-body">
+          <span class="pub-title plain">When the Penalty Sets the Price: Inflation and FuelEU Maritime compliance after 2040</span>
+          <p class="authors"><strong>N. Dey</strong></p>
+        </div>
+      </li>
+    </ol>
+
     <h3 class="label">In preparation</h3>
     <ol class="pubs prep">
       <li class="pub">
         <div class="pub-venue"><span class="venue ghost">M1</span></div>
         <div class="pub-body">
-          <span class="pub-title plain">Decision-regret validation of machine-learning surrogates of supply-chain simulators under disruption</span>
-          <p class="authors"><strong>N. Dey</strong></p>
-        </div>
-      </li>
-      <li class="pub">
-        <div class="pub-venue"><span class="venue ghost">M2</span></div>
-        <div class="pub-body">
           <span class="pub-title plain">Physics-informed machine learning for predictive modeling and optimization of laser-assisted turning</span>
-          <p class="authors">M. M. A. Khan, <strong>N. Dey</strong></p>
+          <p class="authors">M. M. A. Khan, F. Intisar, <strong>N. Dey</strong></p>
         </div>
       </li>
     </ol>
@@ -194,22 +211,28 @@
 
     <article class="project featured">
       <div class="project-meta">
-        <span class="tag live">In progress</span>
-        <span class="mono date">Oct 2026 to present</span>
+        <span class="tag">Submitted for publication</span>
+        <span class="mono date">2026</span>
       </div>
-      <h3>Decision-regret validation of ML surrogates under supply-chain disruption</h3>
+      <h3>Emissions verification in multi-tier supply chains under EU CBAM</h3>
       <p class="muted">Independent research</p>
-      <p>
-        Do ML surrogates trained on undisrupted operating data stay reliable for downstream
-        inventory-policy decisions when disruptions hit? Rather than scoring prediction error,
-        I evaluate surrogates by <strong>decision regret</strong>: the cost of acting on the
-        surrogate instead of the truth.
-      </p>
       <ul class="bullets">
-        <li>A SimPy multi-echelon supply-chain simulator serves as ground truth, with independent replication on the <a href="https://github.com/nil0y-dey/ISOMORPH_Hmod" target="_blank" rel="noopener">ISOMORPH model</a>.</li>
-        <li>Measuring policy-ranking stability, conformal coverage and sensitivity to disruption severity.</li>
+        <li>Modeled supply-chain emissions verification under EU Carbon Border Adjustment Mechanism (CBAM) rules across one-year, multi-year (2026 to 2034) and deadline/capacity settings, comparing immediate and deferred declaration of results.</li>
+        <li>Tested on four steel and aluminium chains (China, India, Türkiye), with open code on <a href="https://github.com/nil0y-dey/CBAM" target="_blank" rel="noopener">GitHub</a> and data on <a href="https://doi.org/10.5281/zenodo.24486312" target="_blank" rel="noopener">Zenodo</a>.</li>
       </ul>
-      <div class="chips"><span>SimPy</span><span>Conformal prediction</span><span>Distribution shift</span><span>Inventory policy</span></div>
+    </article>
+
+    <article class="project">
+      <div class="project-meta">
+        <span class="tag">Submitted for publication</span>
+        <span class="mono date">2026</span>
+      </div>
+      <h3>Market equilibrium, penalty escalation and banking under FuelEU Maritime</h3>
+      <p class="muted">Independent research</p>
+      <ul class="bullets">
+        <li>Modeled 13,466 ships (70 classes) from 2025 to 2050 with endogenous pool and renewable-fuel market clearing, evaluating inflation erosion of a nominal penalty, escalation resets and exit-forfeited banking.</li>
+        <li>Built a companion aggregate storage model under biofuel price shocks, with open code and data on <a href="https://github.com/nil0y-dey/fuelEU-compliance" target="_blank" rel="noopener">GitHub</a>.</li>
+      </ul>
     </article>
 
     <article class="project">
@@ -351,7 +374,7 @@
   </a>
 </nav>
 
-<script src="assets/main.js?v=10"></script>
+<script src="assets/main.js?v=14"></script>
 
 <script data-goatcounter="https://niloydey.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
